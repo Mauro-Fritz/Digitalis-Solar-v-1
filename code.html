@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sobre Nós &amp; Contato | Digitalis Solar</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;family=Manrope:wght@400;500;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#201b11",
+                        "secondary": "#b9c7e4",
+                        "surface": "#181309",
+                        "tertiary-fixed-dim": "#c1c7cf",
+                        "on-tertiary-fixed-variant": "#41474e",
+                        "tertiary": "#e1e7ef",
+                        "on-primary-fixed": "#261a00",
+                        "secondary-container": "#3c4962",
+                        "primary-container": "#ffc107",
+                        "surface-container-high": "#2f291e",
+                        "on-tertiary-fixed": "#161c22",
+                        "on-secondary-fixed-variant": "#39475f",
+                        "on-primary-container": "#6d5100",
+                        "inverse-surface": "#ece1d0",
+                        "on-surface-variant": "#d4c5ab",
+                        "inverse-primary": "#785900",
+                        "on-background": "#ece1d0",
+                        "on-secondary": "#233148",
+                        "tertiary-fixed": "#dde3eb",
+                        "surface-container": "#241f14",
+                        "on-tertiary": "#2b3137",
+                        "on-secondary-container": "#abb9d6",
+                        "on-error-container": "#ffdad6",
+                        "surface-dim": "#181309",
+                        "on-error": "#690005",
+                        "secondary-fixed-dim": "#b9c7e4",
+                        "outline-variant": "#4f4632",
+                        "surface-container-lowest": "#120e05",
+                        "primary-fixed-dim": "#fabd00",
+                        "on-secondary-fixed": "#0d1c32",
+                        "primary": "#ffe4af",
+                        "secondary-fixed": "#d6e3ff",
+                        "on-surface": "#ece1d0",
+                        "primary-fixed": "#ffdf9e",
+                        "surface-container-highest": "#3a3428",
+                        "error-container": "#93000a",
+                        "outline": "#9c8f78",
+                        "inverse-on-surface": "#363024",
+                        "tertiary-container": "#c5cbd3",
+                        "surface-tint": "#fabd00",
+                        "on-tertiary-container": "#4f565c",
+                        "on-primary-fixed-variant": "#5b4300",
+                        "error": "#ffb4ab",
+                        "surface-variant": "#3a3428",
+                        "background": "#181309",
+                        "surface-bright": "#3f382d",
+                        "on-primary": "#3f2e00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "margin-desktop": "40px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Manrope"],
+                        "display-lg": ["Sora"],
+                        "label-tech": ["JetBrains Mono"],
+                        "headline-lg": ["Sora"],
+                        "headline-lg-mobile": ["Sora"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-tech": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-effect {
+            background: rgba(17, 34, 64, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(185, 199, 228, 0.1);
+        }
+        .glow-solar {
+            box-shadow: 0 0 20px rgba(255, 193, 7, 0.2);
+        }
+        .breathing {
+            animation: breathe 4s ease-in-out infinite;
+        }
+        @keyframes breathe {
+            0%, 100% { opacity: 0.6; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.05); }
+        }
+        .tech-gradient {
+            background: linear-gradient(180deg, #181309 0%, #120e05 100%);
+        }
+        .input-glow:focus {
+            outline: none;
+            border-bottom-color: #ffc107;
+            box-shadow: 0 4px 12px -4px rgba(255, 193, 7, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<nav class="bg-surface/80 dark:bg-surface/80 backdrop-blur-xl docked full-width top-0 sticky z-50 border-b border-outline-variant/10 shadow-md">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-display-lg text-xl font-bold tracking-tight text-primary dark:text-primary-fixed flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">wb_sunny</span>
+                Digitalis Solar
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 font-body-md text-body-md" href="#">Soluções</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 font-body-md text-body-md" href="#">Monitoramento</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 font-body-md text-body-md" href="#">Armazenamento</a>
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary font-body-md text-body-md" href="#">Sobre Nós</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 font-body-md text-body-md" href="#">FAQ</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-bold scale-95 active:scale-90 transition-transform hover:bg-surface-container-high">
+                Solicitar Orçamento
+            </button>
+</div>
+</nav>
+<main class="relative overflow-hidden">
+<!-- Hero Section: Background Animation -->
+<div class="absolute inset-0 z-0 pointer-events-none opacity-20">
+
+</div>
+<!-- History & Vision Section -->
+<section class="relative z-10 px-margin-desktop py-24 max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<div class="inline-block px-3 py-1 border border-primary/30 bg-primary/5 rounded-sm mb-6">
+<span class="font-label-tech text-label-tech text-primary uppercase tracking-widest">Nossa Jornada</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-8">Energia que Evolui com a Humanidade.</h1>
+<p class="text-body-md text-on-surface-variant mb-6 leading-relaxed max-w-xl">
+                        A Digitalis Solar nasceu da convergência entre a sustentabilidade e a alta tecnologia. Não somos apenas instaladores de painéis; somos arquitetos de redes inteligentes que permitem a residências e empresas o domínio total sobre sua geração energética.
+                    </p>
+<p class="text-body-md text-on-surface-variant mb-10 leading-relaxed max-w-xl">
+                        Fundada com a visão de que o sol é a maior fonte de dados e energia do universo, desenvolvemos sistemas de monitoramento preditivo que garantem a máxima eficiência, transformando luz em economia real e liberdade.
+                    </p>
+<div class="grid grid-cols-2 gap-8 border-t border-outline-variant/20 pt-8">
+<div>
+<span class="block font-display-lg text-3xl text-primary mb-1">500MW+</span>
+<span class="font-label-tech text-label-tech text-on-secondary-fixed-variant">GERADOS AO ANO</span>
+</div>
+<div>
+<span class="block font-display-lg text-3xl text-primary mb-1">12k</span>
+<span class="font-label-tech text-label-tech text-on-secondary-fixed-variant">CLIENTES INTELIGENTES</span>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/10 rounded-xl blur-2xl group-hover:bg-primary/20 transition-all duration-700"></div>
+<div class="relative rounded-xl overflow-hidden glass-effect aspect-square flex items-center justify-center p-8 border border-outline-variant/30">
+<img class="w-full h-full object-cover rounded-lg shadow-2xl" data-alt="A sophisticated industrial 3D render of a futuristic solar energy facility at twilight. The scene is dominated by deep navy blue and sleek metallic silver surfaces. In the foreground, high-tech glass solar panels reflect a soft golden sun glow. The atmosphere is visionary and corporate, with floating holographic energy data charts appearing to emerge from the panels, utilizing the Solar Gold color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB96M-Gfae-ap9bltYchbNUN3W9hIF25I5zspd3bwkaXnlDHjPKen-tvMdD99zjCoXYW2_rLJR7YgPWVb63dRhzsy_rHWPuYIwlIYMPqZI-Imo3G67C8upMpJlg66PQJYVt385bb_YdfG2tFwSr1oWYN1wBftAJstH1KUiPA54l5x05fGA_2VX7A6_2LLXe5V5GuHzuMw2KS2_Jf1iZiNCJY0-AQXc_PZ8S_CsUKOLlSXAZSiLbdpavmOpqd5-Bm9Aeb3kadLi7uCMr"/>
+<div class="absolute bottom-8 right-8 bg-surface-container-highest/90 backdrop-blur-md p-4 rounded-xl border border-primary/20">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container breathing" style="font-variation-settings: 'FILL' 1;">bolt</span>
+<div>
+<p class="font-label-tech text-xs text-on-surface-variant">SISTEMA STATUS</p>
+<p class="font-bold text-primary">OTIMIZADO</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Innovations -->
+<section class="bg-surface-container-lowest/50 py-24 px-margin-desktop border-y border-outline-variant/10">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-display-lg text-headline-lg text-on-surface mb-4">Inovações Digitalis</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Tecnologia proprietária desenhada para o controle total do seu futuro energético.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Bento Item 1 -->
+<div class="md:col-span-2 glass-effect p-8 rounded-xl flex flex-col justify-between min-h-[320px] group">
+<div class="flex justify-between items-start">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary mb-4" style="font-variation-settings: 'FILL' 1;">insights</span>
+<h3 class="font-headline-lg text-2xl text-on-surface mb-2">IA Preditiva</h3>
+<p class="text-on-surface-variant max-w-md">Nossa plataforma antecipa quedas de produção causadas por variações climáticas, otimizando o armazenamento antes mesmo da primeira nuvem aparecer.</p>
+</div>
+<div class="bg-primary/10 p-3 rounded-full group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+</div>
+</div>
+<div class="mt-8 flex gap-2">
+<span class="px-3 py-1 bg-surface-container-high rounded-full font-label-tech text-[10px] border border-outline-variant/20 uppercase">Algoritmos Proprietários</span>
+<span class="px-3 py-1 bg-surface-container-high rounded-full font-label-tech text-[10px] border border-outline-variant/20 uppercase">Cloud Sync</span>
+</div>
+</div>
+<!-- Bento Item 2 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10 flex flex-col justify-between group">
+<span class="material-symbols-outlined text-4xl text-secondary mb-4">memory</span>
+<div>
+<h3 class="font-headline-lg text-xl text-on-surface mb-2">Smart Grid Sync</h3>
+<p class="text-on-surface-variant text-sm">Integração nativa com redes inteligentes urbanas para venda automatizada de excedente.</p>
+</div>
+</div>
+<!-- Bento Item 3 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10 flex flex-col justify-between group">
+<span class="material-symbols-outlined text-4xl text-secondary mb-4">shield</span>
+<div>
+<h3 class="font-headline-lg text-xl text-on-surface mb-2">Segurança Camada Zero</h3>
+<p class="text-on-surface-variant text-sm">Criptografia de ponta a ponta em todos os dados de consumo e geração da sua rede.</p>
+</div>
+</div>
+<!-- Bento Item 4 -->
+<div class="md:col-span-2 tech-gradient p-8 rounded-xl border border-outline-variant/20 flex flex-col md:flex-row gap-8 items-center overflow-hidden">
+<div class="flex-1">
+<h3 class="font-headline-lg text-2xl text-on-surface mb-4">Interface de Alta Precisão</h3>
+<p class="text-on-surface-variant mb-6">Acompanhe cada watt gerado em tempo real com nossa Dashboard intuitiva, disponível em todas as plataformas.</p>
+<button class="border border-outline py-2 px-6 rounded-sm text-sm font-bold hover:bg-surface-bright transition-colors uppercase tracking-widest">Ver Demo Online</button>
+</div>
+<div class="flex-1 relative translate-y-8 md:translate-y-12">
+<div class="glass-effect rounded-t-xl p-4 border-b-0">
+<div class="flex gap-1 mb-4">
+<div class="w-2 h-2 rounded-full bg-error"></div>
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+</div>
+<div class="space-y-2">
+<div class="h-4 bg-surface-container-high rounded w-3/4"></div>
+<div class="h-20 bg-primary/10 rounded w-full flex items-end p-2 gap-1">
+<div class="bg-primary h-1/2 w-4 rounded-t-sm"></div>
+<div class="bg-primary h-3/4 w-4 rounded-t-sm"></div>
+<div class="bg-primary h-full w-4 rounded-t-sm"></div>
+<div class="bg-primary h-2/3 w-4 rounded-t-sm"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="px-margin-desktop py-24 max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16">
+<div class="lg:col-span-5">
+<h2 class="font-display-lg text-headline-lg text-on-surface mb-6">Conecte-se ao Futuro.</h2>
+<p class="text-on-surface-variant mb-12">Nossa equipe técnica está pronta para analisar seu perfil de consumo e projetar a solução ideal. Atendimento especializado de ponta a ponta.</p>
+<div class="space-y-8">
+<div class="flex gap-4 items-start">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">headset_mic</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Suporte Técnico 24/7</h4>
+<p class="text-sm text-on-surface-variant">0800 123 4567 | suporte@digitalis.solar</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Hub de Inovação</h4>
+<p class="text-sm text-on-surface-variant">Av. da Tecnologia, 2048 - Tech Park, SP</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">chat</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">WhatsApp Corporativo</h4>
+<p class="text-sm text-on-surface-variant">+55 11 99887-7665</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Modern Form -->
+<div class="lg:col-span-7 glass-effect p-10 rounded-2xl border border-outline-variant/20 relative">
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-tech text-[10px] text-on-surface-variant uppercase tracking-tighter">Nome Completo</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b-2 border-outline-variant/30 px-0 py-3 input-glow text-on-surface transition-all placeholder:text-on-surface-variant/30" placeholder="Ex: Lucas Ferreira" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-tech text-[10px] text-on-surface-variant uppercase tracking-tighter">E-mail Corporativo</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b-2 border-outline-variant/30 px-0 py-3 input-glow text-on-surface transition-all placeholder:text-on-surface-variant/30" placeholder="lucas@empresa.com.br" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-tech text-[10px] text-on-surface-variant uppercase tracking-tighter">Assunto</label>
+<select class="w-full bg-surface-container-lowest border-0 border-b-2 border-outline-variant/30 px-0 py-3 input-glow text-on-surface transition-all appearance-none">
+<option>Solicitar Orçamento</option>
+<option>Suporte Técnico</option>
+<option>Parcerias</option>
+<option>Outros</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-tech text-[10px] text-on-surface-variant uppercase tracking-tighter">Telefone</label>
+<input class="w-full bg-surface-container-lowest border-0 border-b-2 border-outline-variant/30 px-0 py-3 input-glow text-on-surface transition-all placeholder:text-on-surface-variant/30" placeholder="(11) 00000-0000" type="tel"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-tech text-[10px] text-on-surface-variant uppercase tracking-tighter">Sua Mensagem</label>
+<textarea class="w-full bg-surface-container-lowest border-0 border-b-2 border-outline-variant/30 px-0 py-3 input-glow text-on-surface transition-all placeholder:text-on-surface-variant/30 resize-none" placeholder="Conte-nos sobre seu projeto..." rows="4"></textarea>
+</div>
+<div class="flex items-center gap-3 pt-4">
+<input class="rounded-sm bg-surface-container border-outline text-primary focus:ring-primary/20 w-4 h-4" id="privacy" type="checkbox"/>
+<label class="text-xs text-on-surface-variant" for="privacy">Concordo com os termos de privacidade e processamento de dados.</label>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container font-bold py-4 rounded-sm flex items-center justify-center gap-2 hover:opacity-90 transition-opacity glow-solar" type="submit">
+                        ENVIAR SOLICITAÇÃO
+                        <span class="material-symbols-outlined text-sm">send</span>
+</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/20 p-12">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter px-margin-desktop max-w-container-max mx-auto">
+<div class="space-y-6">
+<div class="font-display-lg text-lg font-bold text-primary flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">wb_sunny</span>
+                    Digitalis Solar
+                </div>
+<p class="text-on-surface-variant text-sm max-w-xs leading-relaxed">
+                    Liderando a transição energética global através de inovação, transparência e tecnologia de ponta.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:text-primary transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:text-primary transition-colors" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-on-surface uppercase text-xs tracking-widest">Acesso Rápido</h4>
+<ul class="space-y-2">
+<li><a class="text-on-surface-variant hover:text-primary-container transition-colors font-body-md text-sm" href="#">Termos de Uso</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-container transition-colors font-body-md text-sm" href="#">Privacidade</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-container transition-colors font-body-md text-sm" href="#">Portal do Cliente</a></li>
+<li><a class="text-on-surface-variant hover:text-primary-container transition-colors font-body-md text-sm" href="#">Suporte Técnico</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-bold text-on-surface uppercase text-xs tracking-widest">Newsletter Técnica</h4>
+<p class="text-xs text-on-surface-variant">Receba insights mensais sobre eficiência energética e mercado solar.</p>
+<div class="flex gap-2">
+<input class="bg-surface-container-high border-0 px-4 py-2 text-sm flex-1 rounded-sm focus:ring-1 focus:ring-primary/50" placeholder="seu@email.com" type="email"/>
+<button class="bg-secondary text-on-secondary px-4 py-2 rounded-sm font-bold text-xs hover:opacity-90 transition-opacity">OK</button>
+</div>
+<p class="text-on-surface-variant text-[10px] opacity-60">© 2024 Digitalis Solar. Tecnologia Inteligente para o seu Futuro.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction: Scroll reveal for bento items
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.glass-effect, .bg-surface-container-low').forEach(el => {
+            el.classList.add('opacity-0', 'translate-y-8', 'transition-all', 'duration-700', 'ease-out');
+            observer.observe(el);
+        });
+    </script>
+</body></html>
